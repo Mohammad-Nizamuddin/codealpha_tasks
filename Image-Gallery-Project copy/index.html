@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUMIÈRE — Visual Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-left">
+      <span class="logo">LUMIÈRE</span>
+      <span class="tagline">— a visual archive</span>
+    </div>
+    <nav class="filter-nav">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="nature">Nature</button>
+      <button class="filter-btn" data-filter="urban">Urban</button>
+      <button class="filter-btn" data-filter="abstract">Abstract</button>
+      <button class="filter-btn" data-filter="portrait">Portrait</button>
+    </nav>
+  </header>
+
+  <!-- Image Count Bar -->
+  <div class="count-bar">
+    <span class="count-label">Showing <span id="visible-count">16</span> images</span>
+    <div class="view-toggles">
+      <button class="view-btn active" id="grid-view-btn" title="Grid view">⊞</button>
+      <button class="view-btn" id="list-view-btn" title="Compact view">≡</button>
+    </div>
+  </div>
+
+  <!-- Gallery Grid -->
+  <main class="gallery-grid" id="gallery">
+
+    <!-- Nature -->
+    <figure class="gallery-item" data-category="nature" data-index="0" style="--delay:0.05s">
+      <img src="https://picsum.photos/seed/forest1/800/600" alt="Ancient Forest" loading="lazy" />
+      <figcaption><span class="img-title">Ancient Forest</span><span class="img-cat">Nature</span></figcaption>
+      <div class="item-overlay"><button class="open-lb">View</button></div>
+    </figure>
+
+    <figure class="gallery-item tall" data-category="urban" data-index="1" style="--delay:0.1s">
+      <img src="https://picsum.photos/seed/city2/600/900" alt="Neon Alley" loading="lazy" />
+      <figcaption><span class="img-title">Neon Alley</span><span class="img-cat">Urban</span></figcaption>
+      <div class="item-overlay"><button class="open-lb">View</button></div>
+    </figure>
+
+    <figure class="gallery-item" data-category="abstract" data-index="2" style="--delay:0.15s">
+      <img src="https://picsum.photos/seed/abstract3/800/600" alt="Liquid Chrome" loading="lazy" />
+      <figcaption><span class="img-title">Liquid Chrome</span><span class="img-cat">Abstract</span></figcaption>
+      <div class="item-overlay"><button class="open-lb">View</button></div>
+    </figure>
+
+    <figure class="gallery-item" data-category="portrait" data-index="3" style="--delay:0.2s">
+      <img src="https://picsum.photos/seed/portrait4/800/700" alt="Solitude" loading="lazy" />
+      <figcaption><span class="img-title">Solitude</span><span class="img-cat">Portrait</span></figcaption>
+      <div class="item-overlay"><button class="open-lb">View</button></div>
+    </figure>
+
+    <figure class="gallery-item wide" data-category="nature" data-index="4" style="--delay:0.25s">
+      <img src="https://picsum.photos/seed/mountain5/1200/600" alt="Himalayan Dusk" loading="lazy" />
+      <figcaption><span class="img-title">Himalayan Dusk</span><span class="img-cat">Nature</span></figcaption>
+      <div class="item-overlay"><button class="open-lb">View</button></div>
+    </figure>
+
+    <figure class="gallery-item" data-category="abstract" data-index="5" style="--delay:0.3s">
+      <img src="https://picsum.photos/seed/wave6/800/600" alt="Sound Wave" loading="lazy" />
+      <figcaption><span class="img-title">Sound Wave</span><span class="img-cat">Abstract</span></figcaption>
+      <div class="item-overlay"><button class="open-lb">View</button></div>
+    </figure>
+
+    <figure class="gallery-item" data-category="urban" data-index="6" style="--delay:0.35s">
+      <img src="https://picsum.photos/seed/bridge7/800/600" alt="Steel Bridge" loading="lazy" />
+      <figcaption><span class="img-title">Steel Bridge</span><span class="img-cat">Urban</span></figcaption>
+      <div class="item-overlay"><button class="open-lb">View</button></div>
+    </figure>
+
+    <figure class="gallery-item tall" data-category="nature" data-index="7" style="--delay:0.4s">
+      <img src="https://picsum.photos/seed/waterfall8/600/900" alt="Cascade" loading="lazy" />
+      <figcaption><span class="img-title">Cascade</span><span class="img-cat">Nature</span></figcaption>
+      <div class="item-overlay"><button class="open-lb">View</button></div>
+    </figure>
+
+    <figure class="gallery-item" data-category="portrait" data-index="8" style="--delay:0.45s">
+      <img src="https://picsum.photos/seed/face9/800/600" alt="Reverie" loading="lazy" />
+      <figcaption><span class="img-title">Reverie</span><span class="img-cat">Portrait</span></figcaption>
+      <div class="item-overlay"><button class="open-lb">View</button></div>
+    </figure>
+
+    <figure class="gallery-item" data-category="urban" data-index="9" style="--delay:0.5s">
+      <img src="https://picsum.photos/seed/metro10/800/600" alt="Metro Rush" loading="lazy" />
+      <figcaption><span class="img-title">Metro Rush</span><span class="img-cat">Urban</span></figcaption>
+      <div class="item-overlay"><button class="open-lb">View</button></div>
+    </figure>
+
+    <figure class="gallery-item wide" data-category="abstract" data-index="10" style="--delay:0.55s">
+      <img src="https://picsum.photos/seed/geo11/1200/600" alt="Geometry IV" loading="lazy" />
+      <figcaption><span class="img-title">Geometry IV</span><span class="img-cat">Abstract</span></figcaption>
+      <div class="item-overlay"><button class="open-lb">View</button></div>
+    </figure>
+
+    <figure class="gallery-item" data-category="nature" data-index="11" style="--delay:0.6s">
+      <img src="https://picsum.photos/seed/desert12/800/600" alt="Sahara Gold" loading="lazy" />
+      <figcaption><span class="img-title">Sahara Gold</span><span class="img-cat">Nature</span></figcaption>
+      <div class="item-overlay"><button class="open-lb">View</button></div>
+    </figure>
+
+    <figure class="gallery-item" data-category="portrait" data-index="12" style="--delay:0.65s">
+      <img src="https://picsum.photos/seed/elder13/800/600" alt="Wisdom" loading="lazy" />
+      <figcaption><span class="img-title">Wisdom</span><span class="img-cat">Portrait</span></figcaption>
+      <div class="item-overlay"><button class="open-lb">View</button></div>
+    </figure>
+
+    <figure class="gallery-item" data-category="urban" data-index="13" style="--delay:0.7s">
+      <img src="https://picsum.photos/seed/rooftop14/800/600" alt="Rooftop Garden" loading="lazy" />
+      <figcaption><span class="img-title">Rooftop Garden</span><span class="img-cat">Urban</span></figcaption>
+      <div class="item-overlay"><button class="open-lb">View</button></div>
+    </figure>
+
+    <figure class="gallery-item" data-category="abstract" data-index="14" style="--delay:0.75s">
+      <img src="https://picsum.photos/seed/smoke15/800/600" alt="Smoke Signal" loading="lazy" />
+      <figcaption><span class="img-title">Smoke Signal</span><span class="img-cat">Abstract</span></figcaption>
+      <div class="item-overlay"><button class="open-lb">View</button></div>
+    </figure>
+
+    <figure class="gallery-item" data-category="nature" data-index="15" style="--delay:0.8s">
+      <img src="https://picsum.photos/seed/ocean16/800/600" alt="Deep Pacific" loading="lazy" />
+      <figcaption><span class="img-title">Deep Pacific</span><span class="img-cat">Nature</span></figcaption>
+      <div class="item-overlay"><button class="open-lb">View</button></div>
+    </figure>
+
+  </main>
+
+  <!-- No results message -->
+  <div class="no-results" id="no-results" style="display:none">No images in this category.</div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button class="lb-close" id="lb-close" aria-label="Close">✕</button>
+
+    <div class="lb-filters" id="lb-filters">
+      <button class="lf-btn active" data-filter="none">Original</button>
+      <button class="lf-btn" data-filter="grayscale(1)">Mono</button>
+      <button class="lf-btn" data-filter="sepia(0.8)">Sepia</button>
+      <button class="lf-btn" data-filter="hue-rotate(180deg) saturate(1.5)">Shift</button>
+      <button class="lf-btn" data-filter="contrast(1.4) brightness(0.9)">Contrast</button>
+    </div>
+
+    <button class="lb-nav lb-prev" id="lb-prev" aria-label="Previous">&#8592;</button>
+
+    <div class="lb-stage">
+      <img src="" alt="" id="lb-img" />
+      <div class="lb-info">
+        <p class="lb-title" id="lb-title"></p>
+        <p class="lb-meta" id="lb-meta"></p>
+        <p class="lb-counter" id="lb-counter"></p>
+      </div>
+    </div>
+
+    <button class="lb-nav lb-next" id="lb-next" aria-label="Next">&#8594;</button>
+  </div>
+
+  <div class="lb-backdrop" id="lb-backdrop"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
